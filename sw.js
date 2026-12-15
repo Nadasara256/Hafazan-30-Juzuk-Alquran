@@ -1,5 +1,5 @@
-/* Huffaz Diary: service worker (cache-first, kemas kini di latar). Versi: aecfdc5a82 */
-const CACHE = 'hafazan-aecfdc5a82';
+/* Huffaz Diary: service worker (cache-first, kemas kini di latar). Versi: 5d19d3be6d */
+const CACHE = 'hafazan-5d19d3be6d';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'icon-180.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
